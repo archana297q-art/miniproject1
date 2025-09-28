@@ -1,0 +1,987 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyDrop - Drone Delivery System</title>
+    <link rel="stylesheet" href="css/service.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    
+    <style>
+        
+    </style>
+</head>
+<body>
+    
+    
+    <!-- Navigation -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top bg-dark">
+  <div class="container">
+    <!-- Logo -->
+    <a class="navbar-brand" href="#home">
+      <i class="fas fa-helicopter me-2"></i>SkyDrop
+    </a>
+
+    <!-- Toggle for Mobile -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Menu -->
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto"> <!-- ms-auto pushes nav to the END -->
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+        
+        <li class="nav-item"><a class="nav-link" href="#order">Order</a></li>
+        <li class="nav-item"><a class="nav-link" href="#tracking">Track</a></li>
+        <li class="nav-item"><a class="nav-link" href="#admin">Admin</a></li>
+        <li class="nav-item"><a class="nav-link" href="login1.html">Log in</a></li>
+        <li class="nav-item"><a class="nav-link" href="#feedback">Feedback</a></li>
+        <li class="nav-item"><a class="nav-link" href="product1.html">Products</a></li>
+      </ul>
+      <!-- Theme Toggle Button -->
+      <button class="theme-toggle ms-3" onclick="toggleTheme()">
+        <i class="fas fa-moon" id="theme-icon"></i>
+      </button>
+    </div>
+  </div>
+</nav>
+
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="drone-animation">
+            <i class="fas fa-helicopter"></i>
+        </div>
+        <div class="container hero-content">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="display-4 fw-bold mb-4">Delivering Your Orders Faster with Drones!</h1>
+                    <p class="lead mb-4">Experience the future of delivery with our cutting-edge drone technology. Fast, reliable, and eco-friendly delivery solutions at your fingertips.</p>
+                    <div class="d-flex gap-3 flex-wrap">
+                        <button class="btn btn-primary btn-lg" onclick="scrollToSection('order')">
+                            <i class="fas fa-shopping-cart me-2"></i>Order Now
+                        </button>
+                        <button class="btn btn-outline-light btn-lg" onclick="scrollToSection('services')">
+                            <i class="fas fa-concierge-bell me-2"></i>Our Services
+                        </button>
+                    </div>
+                </div>
+                <div class="col-lg-6 text-center">
+                    <div class="mt-5 mt-lg-0">
+                        <i class="fas fa-shipping-fast" style="font-size: 8rem; opacity: 0.3;"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Hero Section -->
+    <section id="services" class="services-hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="display-4 fw-bold mb-4">Our Drone Delivery Services</h1>
+                    <p class="lead mb-4">Revolutionary delivery solutions powered by cutting-edge drone technology. Fast, reliable, and eco-friendly services tailored to meet all your delivery needs.</p>
+                    <div class="service-stats row g-3">
+                        <div class="col-4 text-center">
+                            <div class="stat-number">500+</div>
+                            <div class="stat-label">Daily Deliveries</div>
+                        </div>
+                        <div class="col-4 text-center">
+                            <div class="stat-number">15min</div>
+                            <div class="stat-label">Average Time</div>
+                        </div>
+                        <div class="col-4 text-center">
+                            <div class="stat-number">99.8%</div>
+                            <div class="stat-label">Success Rate</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="services-animation">
+                        <div class="floating-drone">
+                            <i class="fas fa-helicopter"></i>
+                        </div>
+                        <div class="delivery-path">
+                            <div class="path-dot start-point"></div>
+                            <div class="path-line"></div>
+                            <div class="path-dot end-point"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Services Section -->
+    <section class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Our Core Services</h2>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="card service-card text-center p-4 h-100">
+                        <div class="">
+                            <i class=""></i>
+                        </div>
+                         <img src="img/d2.jpg" alt="" class="w-100 h-100 p-2">
+                        <h4>Food Delivery by Drone</h4>
+                       
+                        <p>Hot, fresh meals delivered in under 20 minutes. Perfect for restaurants, cafes, and food chains looking to provide lightning-fast service.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check text-success me-2"></i>Temperature controlled</li>
+                            <li><i class="fas fa-check text-success me-2"></i>15-20 min delivery</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Real-time tracking</li>
+                        </ul>
+                        <button class="btn btn-outline-primary mt-3">Learn More</button>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card service-card text-center p-4 h-100">
+                        <div class="">
+                            <i class=""></i>
+                        </div>
+                         <img src="img/p9.jpg" alt="" class="w-100 h-100 p-3">
+                        <h4>Medical & Emergency Supply</h4>
+                        <p>Critical medical supplies, prescriptions, and emergency items delivered with highest priority and security protocols.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check text-success me-2"></i>24/7 availability</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Priority delivery</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Secure handling</li>
+                        </ul>
+                        <button class="btn btn-outline-primary mt-3">Learn More</button>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card service-card text-center p-4 h-100">
+                        <div class="">
+                            <i class=""></i>
+                        </div>
+                         <img src="img/p6.jpg" alt="" class="w-100 h-100 p-2">
+                        <h4>E-commerce Package Delivery</h4>
+                        <p>Fast and reliable delivery for online retailers. Boost customer satisfaction with same-day drone delivery options.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check text-success me-2"></i>Same-day delivery</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Package tracking</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Flexible scheduling</li>
+                        </ul>
+                        <button class="btn btn-outline-primary mt-3">Learn More</button>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card service-card text-center p-4 h-100">
+                        <div class="">
+                            <i class=""></i>
+                        </div>
+                         <img src="img/d1.jpg" alt="" class="w-100 h-100 p-2">
+                        <h4>Same-Day Citywide Delivery</h4>
+                        <p>Ultra-fast citywide delivery service for urgent documents, small packages, and time-sensitive items across the metropolitan area.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check text-success me-2"></i>City-wide coverage</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Express service</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Instant notifications</li>
+                        </ul>
+                        <button class="btn btn-outline-primary mt-3">Learn More</button>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card service-card text-center p-4 h-100">
+                        <div class="">
+                            <i class=""></i>
+                        </div>
+                         <img src="img/s7.jpg" alt="" class="w-100 h-100 p-2">
+                        <h4>Eco-Friendly Green Drones</h4>
+                        <p>Sustainable delivery solutions using solar-powered drones and carbon-neutral operations. Perfect for environmentally conscious businesses.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check text-success me-2"></i>Zero emissions</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Solar powered</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Carbon neutral</li>
+                        </ul>
+                        <button class="btn btn-outline-primary mt-3">Learn More</button>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card service-card text-center p-3 h-100">
+                        <div class="">
+                            <i class=""></i>
+                        </div>
+                         <img src="img/p4.jpg" alt="" class="w-100 h-100 p-2">
+                        <h4>Premium VIP Service</h4>
+                        <p>Exclusive delivery service with dedicated drones, white-glove handling, and personalized customer support for high-value items.</p>
+                        <ul class="service-features">
+                            <li><i class="fas fa-check text-success me-2"></i>Dedicated drone</li>
+                            <li><i class="fas fa-check text-success me-2"></i>VIP support</li>
+                            <li><i class="fas fa-check text-success me-2"></i>Premium handling</li>
+                        </ul>
+                        <button class="btn btn-outline-primary mt-3">Learn More</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Why Choose SkyDrop?</h2>
+            <div class="row g-4">
+                <div class="col-md-3 col-sm-6">
+                    <div class="why-choose-card text-center p-4">
+                        <div class="why-icon">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <h5>Fast & Reliable</h5>
+                        <p>Lightning-fast delivery with 99.8% on-time performance</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="why-choose-card text-center p-4">
+                        <div class="why-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h5>Real-Time Tracking</h5>
+                        <p>Live GPS tracking and instant delivery notifications</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="why-choose-card text-center p-4">
+                        <div class="why-icon">
+                            <i class="fas fa-battery-full"></i>
+                        </div>
+                        <h5>Eco-Friendly Technology</h5>
+                        <p>Solar-powered drones with zero carbon emissions</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="why-choose-card text-center p-4">
+                        <div class="why-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h5>Secure Delivery</h5>
+                        <p>Advanced security protocols and insured packages</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+  
+    <section class="section bg-light py-5">
+  <div class="container">
+    <h2 class="section-title text-center mb-5">How It Works</h2>
+    <div class="row g-4">
+
+      <!-- Step 1 -->
+      <div class="col-lg-3 col-md-6">
+        <div class="card h-100 text-center shadow-sm border-0">
+          <div class="card-body">
+            <div class="step-number mb-2">1</div>
+            <div class="step-icon mb-3">
+              <i class="fas fa-mobile-alt fa-2x text-primary"></i>
+            </div>
+            <img src="img/p13.jpg" class="img-fluid rounded mb-3" alt="Place Order">
+            <h5 class="card-title">Place Order</h5>
+            <p class="card-text">Simply place your order through our app or website. Select your items and delivery location.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Step 2 -->
+      <div class="col-lg-3 col-md-6">
+        <div class="card h-100 text-center shadow-sm border-0">
+          <div class="card-body">
+            <div class="step-number mb-2">2</div>
+            <div class="step-icon mb-3">
+              <i class="fas fa-helicopter fa-2x text-success"></i>
+            </div>
+            <img src="img/s1.jpg" class="img-fluid rounded mb-3" alt="Drone Pickup">
+            <h5 class="card-title">Drone Pickup</h5>
+            <p class="card-text">Our smart system assigns the nearest available drone to collect your package from the pickup location.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Step 3 -->
+      <div class="col-lg-3 col-md-6">
+        <div class="card h-100 text-center shadow-sm border-0">
+          <div class="card-body">
+            <div class="step-number mb-2">3</div>
+            <div class="step-icon mb-3">
+              <i class="fas fa-satellite-dish fa-2x text-warning"></i>
+            </div>
+            <img src="img/c5.jpg" class="img-fluid rounded mb-3" alt="Tracking">
+            <h5 class="card-title">Real-Time Tracking</h5>
+            <p class="card-text">Track your delivery in real-time with live GPS updates and estimated arrival notifications.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Step 4 -->
+      <div class="col-lg-3 col-md-6">
+        <div class="card h-100 text-center shadow-sm border-0">
+          <div class="card-body">
+            <div class="step-number mb-2">4</div>
+            <div class="step-icon mb-3">
+              <i class="fas fa-home fa-2x text-danger"></i>
+            </div>
+            <img src="img/s3.jpeg" class="img-fluid rounded mb-3" alt="Safe Delivery">
+            <h5 class="card-title">Safe Delivery</h5>
+            <p class="card-text">Your package is safely delivered to your doorstep with photo confirmation and delivery notification.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section><!-- Specifications Section -->
+    <section id="specs" class="py-5">
+        <div class="container">
+            <div class="section-card">
+                <h2 class="text-center fw-bold mb-5">Technical Specifications</h2>
+                <div class="row">
+                    <div class="col-lg-6 mb-4">
+                        <h5>Flight Performance</h5>
+                        <div class="mb-3">
+                            <div class="d-flex justify-content-between">
+                                <span>Max Speed</span>
+                                <span>65 km/h</span>
+                            </div>
+                            <div class="progress-custom">
+                                <div class="progress-bar-custom" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <div class="d-flex justify-content-between">
+                                <span>Flight Time</span>
+                                <span>30 minutes</span>
+                            </div>
+                            <div class="progress-custom">
+                                <div class="progress-bar-custom" style="width: 75%"></div>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <div class="d-flex justify-content-between">
+                                <span>Range</span>
+                                <span>8 km</span>
+                            </div>
+                            <div class="progress-custom">
+                                <div class="progress-bar-custom" style="width: 70%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 mb-4">
+                        <h5>Camera Capabilities</h5>
+                        <div class="mb-3">
+                            <div class="d-flex justify-content-between">
+                                <span>Video Quality</span>
+                                <span>4K UHD</span>
+                            </div>
+                            <div class="progress-custom">
+                                <div class="progress-bar-custom" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <div class="d-flex justify-content-between">
+                                <span>Photo Resolution</span>
+                                <span>20 MP</span>
+                            </div>
+                            <div class="progress-custom">
+                                <div class="progress-bar-custom" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <div class="d-flex justify-content-between">
+                                <span>Gimbal Stability</span>
+                                <span>3-axis</span>
+                            </div>
+                            <div class="progress-custom">
+                                <div class="progress-bar-custom" style="width: 100%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="row mt-4">
+                    <div class="col-md-4 text-center mb-3">
+                        <div class="border rounded p-3">
+                            <i class="fas fa-weight-hanging fa-2x text-primary mb-2"></i>
+                            <h6>Weight</h6>
+                            <p class="mb-0">899g</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 text-center mb-3">
+                        <div class="border rounded p-3">
+                            <i class="fas fa-thermometer-half fa-2x text-primary mb-2"></i>
+                            <h6>Operating Temperature</h6>
+                            <p class="mb-0">-10°C to 40°C</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 text-center mb-3">
+                        <div class="border rounded p-3">
+                            <i class="fas fa-wind fa-2x text-primary mb-2"></i>
+                            <h6>Wind Resistance</h6>
+                            <p class="mb-0">Up to 10 m/s</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Testimonials Section -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">What Our Customers Say</h2>
+            <div id="testimonialsCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#testimonialsCarousel" data-bs-slide-to="0" class="active"></button>
+                    <button type="button" data-bs-target="#testimonialsCarousel" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#testimonialsCarousel" data-bs-slide-to="2"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="testimonial-card text-center p-5">
+                                    <div class="testimonial-stars mb-3">
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                    </div>
+                                    <blockquote class="blockquote">
+                                        <p class="mb-4">"Absolutely amazing service! My lunch was delivered in just 12 minutes, still hot and fresh. The real-time tracking made it so convenient to know exactly when it would arrive."</p>
+                                    </blockquote>
+                                    <div class="testimonial-author">
+                                        <div class="author-avatar">
+                                            <i class="fas fa-user-circle"></i>
+                                        </div>
+                                        <div class="author-info">
+                                            <h6 class="mb-0">Sarah Johnson</h6>
+                                            <small class="text-muted">Marketing Manager</small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="testimonial-card text-center p-5">
+                                    <div class="testimonial-stars mb-3">
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                    </div>
+                                    <blockquote class="blockquote">
+                                        <p class="mb-4">"The medical delivery service saved my day! I needed urgent medication and it arrived within 15 minutes. Professional, secure, and incredibly fast."</p>
+                                    </blockquote>
+                                    <div class="testimonial-author">
+                                        <div class="author-avatar">
+                                            <i class="fas fa-user-circle"></i>
+                                        </div>
+                                        <div class="author-info">
+                                            <h6 class="mb-0">Dr. Michael Chen</h6>
+                                            <small class="text-muted">Healthcare Professional</small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="testimonial-card text-center p-5">
+                                    <div class="testimonial-stars mb-3">
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                    </div>
+                                    <blockquote class="blockquote">
+                                        <p class="mb-4">"As an e-commerce business owner, SkyDrop has revolutionized our delivery service. Our customers love the speed and we've seen a 40% increase in satisfaction ratings!"</p>
+                                    </blockquote>
+                                    <div class="testimonial-author">
+                                        <div class="author-avatar">
+                                            <i class="fas fa-user-circle"></i>
+                                        </div>
+                                        <div class="author-info">
+                                            <h6 class="mb-0">Emma Rodriguez</h6>
+                                            <small class="text-muted">Business Owner</small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#testimonialsCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#testimonialsCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order Form Section -->
+    <section id="order" class="section">
+        <div class="container">
+            <h2 class="section-title">Place Your Order</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="card shadow-lg border-0">
+                        <div class="card-body p-5">
+                            <form id="orderForm">
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <label class="form-label fw-bold">Pickup Address</label>
+                                        <div class="input-group">
+                                            <span class="input-group-text"><i class="fas fa-map-marker-alt text-primary"></i></span>
+                                            <input type="text" class="form-control" placeholder="Enter pickup location" required>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label fw-bold">Delivery Address</label>
+                                        <div class="input-group">
+                                            <span class="input-group-text"><i class="fas fa-home text-success"></i></span>
+                                            <input type="text" class="form-control" placeholder="Enter delivery location" required>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label fw-bold">Item Category</label>
+                                        <select class="form-select" required>
+                                            <option value="">Select category</option>
+                                            <option value="food">🍕 Food & Beverages</option>
+                                            <option value="medicine">💊 Medicine</option>
+                                            <option value="parcel">📦 General Parcel</option>
+                                            <option value="documents">📄 Documents</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label fw-bold">Delivery Mode</label>
+                                        <div class="mt-2">
+                                            <div class="form-check form-check-inline">
+                                                <input class="form-check-input" type="radio" name="deliveryMode" id="normal" value="normal" checked>
+                                                <label class="form-check-label" for="normal">
+                                                    <i class="fas fa-truck me-1"></i>Normal (60 min)
+                                                </label>
+                                            </div>
+                                            <div class="form-check form-check-inline">
+                                                <input class="form-check-input" type="radio" name="deliveryMode" id="express" value="express">
+                                                <label class="form-check-label" for="express">
+                                                    <i class="fas fa-helicopter me-1"></i>Express Drone (30 min)
+                                                </label>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-12">
+                                        <label class="form-label fw-bold">Special Instructions</label>
+                                        <textarea class="form-control" rows="3" placeholder="Any special delivery instructions..."></textarea>
+                                    </div>
+                                    <div class="col-12 text-center mt-4">
+                                        <button type="submit" class="btn btn-primary btn-lg px-5">
+                                            <i class="fas fa-paper-plane me-2"></i>Place Order
+                                        </button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+     <!-- Order / Booking Form (multi-step via CSS tabs)
+    <section id="order" class="max-w-7xl mx-auto px-4 py-16">
+      <h2 class="text-3xl sm:text-4xl font-extrabold mb-6">Book a delivery</h2>
+      <div class="glass p-0 overflow-hidden">
+        <!-- Steps -->
+        <!-- <div class="steps px-4 pt-4">
+          <input type="radio" name="step" id="step1" checked />
+          <label class="tab inline-block mr-2" for="step1" role="tab" aria-controls="panel1">Pickup</label>
+
+          <input type="radio" name="step" id="step2" />
+          <label class="tab inline-block mr-2" for="step2" role="tab" aria-controls="panel2">Dropoff</label>
+
+          <input type="radio" name="step" id="step3" />
+          <label class="tab inline-block" for="step3" role="tab" aria-controls="panel3">Confirm</label>
+
+          <div class="panels p-6">
+            <!-- Panel 1 -->
+            
+
+    <!-- Tracking Section -->
+    <section id="tracking" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Track Your Delivery</h2>
+            <div class="row">
+                <div class="col-lg-6">
+                    <div class="card shadow-lg border-0 mb-4">
+                        <div class="card-header bg-primary text-white">
+                            <h5 class="mb-0"><i class="fas fa-search me-2"></i>Order #SKD-2024-001</h5>
+                        </div>
+                        <div class="card-body">
+                            <div class="delivery-progress">
+                                <div class="progress-step completed">
+                                    <div class="step-icon">
+                                        <i class="fas fa-check-circle"></i>
+                                    </div>
+                                    <div>
+                                        <strong>Order Confirmed</strong>
+                                        <br><small class="text-muted">2:30 PM - Your order has been confirmed</small>
+                                    </div>
+                                </div>
+                                <div class="progress-step completed">
+                                    <div class="step-icon">
+                                        <i class="fas fa-helicopter"></i>
+                                    </div>
+                                    <div>
+                                        <strong>Drone Assigned</strong>
+                                        <br><small class="text-muted">2:35 PM - Drone SKY-07 assigned to your order</small>
+                                    </div>
+                                </div>
+                                <div class="progress-step active">
+                                    <div class="step-icon">
+                                        <i class="fas fa-shipping-fast"></i>
+                                    </div>
+                                    <div>
+                                        <strong>Out for Delivery</strong>
+                                        <br><small class="text-muted">2:45 PM - Drone is 60% en route</small>
+                                    </div>
+                                </div>
+                                <div class="progress-step">
+                                    <div class="step-icon">
+                                        <i class="fas fa-gift"></i>
+                                    </div>
+                                    <div>
+                                        <strong>Delivered</strong>
+                                        <br><small class="text-muted">Estimated: 3:15 PM</small>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="progress mb-3">
+                                <div class="progress-bar bg-warning" style="width: 60%">60%</div>
+                            </div>
+                            <p class="text-center mb-0">
+                                <strong>Estimated arrival: 12 minutes</strong>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="card shadow-lg border-0">
+                        <div class="card-header bg-success text-white">
+                            <h5 class="mb-0"><i class="fas fa-map me-2"></i>Live Tracking</h5>
+                        </div>
+                        <div class="card-body p-0">
+                            <div class="map-container" style="background: linear-gradient(rgba(229, 243, 255, 0.8), rgba(240, 249, 255, 0.8)), url('https://images.unsplash.com/photo-1524661135-423995f22d0b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80'); background-size: cover; background-position: center;">
+                                <div class="map-marker pickup-marker">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div class="map-marker delivery-marker">
+                                    <i class="fas fa-home"></i>
+                                </div>
+                                <div class="map-drone">
+                                    <i class="fas fa-helicopter"></i>
+                                </div>
+                                <div class="position-absolute bottom-0 start-0 p-3">
+                                    <small class="badge bg-primary">Drone SKY-07</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Admin Dashboard -->
+    <section id="admin" class="section">
+        <div class="container">
+            <h2 class="section-title">Drone Fleet Management</h2>
+            <div class="card shadow-lg border-0">
+                <div class="card-header bg-primary text-white">
+                    <h5 class="mb-0"><i class="fas fa-cogs me-2"></i>Active Drones</h5>
+                </div>
+                <div class="card-body p-0">
+                    <div class="table-responsive">
+                        <table class="table table-hover mb-0 drone-table">
+                            <thead>
+                                <tr>
+                                    <th>Drone ID</th>
+                                    <th>Status</th>
+                                    <th>Battery</th>
+                                    <th>Location</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>SKY-01</strong></td>
+                                    <td><span class="status-badge status-idle">Idle</span></td>
+                                    <td>
+                                        <div class="battery-indicator">
+                                            <div class="battery-bar">
+                                                <div class="battery-fill battery-high" style="width: 85%"></div>
+                                            </div>
+                                            <span>85%</span>
+                                        </div>
+                                    </td>
+                                    <td>Base Station A</td>
+                                    <td>
+                                        <button class="btn btn-sm btn-success me-1" onclick="activateDrone('SKY-01')">
+                                            <i class="fas fa-play"></i>
+                                        </button>
+                                        <button class="btn btn-sm btn-warning">
+                                            <i class="fas fa-cog"></i>
+                                        </button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td><strong>SKY-02</strong></td>
+                                    <td><span class="status-badge status-delivering">Delivering</span></td>
+                                    <td>
+                                        <div class="battery-indicator">
+                                            <div class="battery-bar">
+                                                <div class="battery-fill battery-medium" style="width: 60%"></div>
+                                            </div>
+                                            <span>60%</span>
+                                        </div>
+                                    </td>
+                                    <td>Downtown Area</td>
+                                    <td>
+                                        <button class="btn btn-sm btn-info me-1">
+                                            <i class="fas fa-map-marker-alt"></i>
+                                        </button>
+                                        <button class="btn btn-sm btn-danger">
+                                            <i class="fas fa-stop"></i>
+                                        </button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td><strong>SKY-03</strong></td>
+                                    <td><span class="status-badge status-charging">Charging</span></td>
+                                    <td>
+                                        <div class="battery-indicator">
+                                            <div class="battery-bar">
+                                                <div class="battery-fill battery-low" style="width: 25%"></div>
+                                            </div>
+                                            <span>25%</span>
+                                        </div>
+                                    </td>
+                                    <td>Base Station B</td>
+                                    <td>
+                                        <button class="btn btn-sm btn-secondary me-1" disabled>
+                                            <i class="fas fa-battery-quarter"></i>
+                                        </button>
+                                        <button class="btn btn-sm btn-warning">
+                                            <i class="fas fa-cog"></i>
+                                        </button>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feedback Section -->
+    <section id="feedback" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Share Your Experience</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-6">
+                    <div class="card shadow-lg border-0">
+                        <div class="card-body p-5">
+                            <form id="feedbackForm">
+                                <div class="text-center mb-4">
+                                    <h5>Rate Your Delivery Experience</h5>
+                                    <div class="star-rating" id="starRating">
+                                        <i class="fas fa-star star" data-rating="1"></i>
+                                        <i class="fas fa-star star" data-rating="2"></i>
+                                        <i class="fas fa-star star" data-rating="3"></i>
+                                        <i class="fas fa-star star" data-rating="4"></i>
+                                        <i class="fas fa-star star" data-rating="5"></i>
+                                    </div>
+                                    <p class="mt-2 mb-0" id="ratingText">Click to rate</p>
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label fw-bold">Your Feedback</label>
+                                    <textarea class="form-control" rows="4" placeholder="Tell us about your experience with our drone delivery service..."></textarea>
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label fw-bold">Email (Optional)</label>
+                                    <input type="email" class="form-control" placeholder="your@email.com">
+                                </div>
+                                <div class="text-center">
+                                    <button type="submit" class="btn btn-primary btn-lg px-5">
+                                        <i class="fas fa-paper-plane me-2"></i>Submit Feedback
+                                    </button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5><i class="fas fa-helicopter me-2"></i>SkyDrop</h5>
+                    <p>Revolutionizing delivery with cutting-edge drone technology.</p>
+                </div>
+                <div class="col-md-4">
+                    <h6>Quick Links</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#home" class="text-light text-decoration-none">Home</a></li>
+                        <li><a href="#order" class="text-light text-decoration-none">Order</a></li>
+                        <li><a href="#tracking" class="text-light text-decoration-none">Track</a></li>
+                        <li><a href="#feedback" class="text-light text-decoration-none">Feedback</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h6>Contact</h6>
+                    <p><i class="fas fa-phone me-2"></i>1-800-SKYDROP</p>
+                    <p><i class="fas fa-envelope me-2"></i>info@skydrop.com</p>
+                </div>
+            </div>
+            <hr>
+            <div class="text-center">
+                <p>&copy; 2025 SkyDrop. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Theme Toggle
+        function toggleTheme() {
+            const body = document.body;
+            const themeIcon = document.getElementById('theme-icon');
+            
+            body.classList.toggle('dark-mode');
+            
+            if (body.classList.contains('dark-mode')) {
+                themeIcon.className = 'fas fa-sun';
+                localStorage.setItem('theme', 'dark');
+            } else {
+                themeIcon.className = 'fas fa-moon';
+                localStorage.setItem('theme', 'light');
+            }
+        }
+
+        // Load saved theme
+        document.addEventListener('DOMContentLoaded', function() {
+            const savedTheme = localStorage.getItem('theme');
+            if (savedTheme === 'dark') {
+                document.body.classList.add('dark-mode');
+                document.getElementById('theme-icon').className = 'fas fa-sun';
+            }
+        });
+
+        // Smooth scrolling
+        function scrollToSection(sectionId) {
+            document.getElementById(sectionId).scrollIntoView({
+                behavior: 'smooth'
+            });
+        }
+
+        // Star Rating
+        const stars = document.querySelectorAll('.star');
+        const ratingText = document.getElementById('ratingText');
+        let currentRating = 0;
+
+        stars.forEach(star => {
+            star.addEventListener('click', function() {
+                currentRating = parseInt(this.dataset.rating);
+                updateStars();
+                updateRatingText();
+            });
+
+            star.addEventListener('mouseover', function() {
+                const hoverRating = parseInt(this.dataset.rating);
+                highlightStars(hoverRating);
+            });
+        });
+
+        document.getElementById('starRating').addEventListener('mouseleave', function() {
+            updateStars();
+        });
+
+        function updateStars() {
+            stars.forEach((star, index) => {
+                if (index < currentRating) {
+                    star.classList.add('active');
+                } else {
+                    star.classList.remove('active');
+                }
+            });
+        }
+
+        function highlightStars(rating) {
+            stars.forEach((star, index) => {
+                if (index < rating) {
+                    star.classList.add('active');
+                } else {
+                    star.classList.remove('active');
+                }
+            });
+        }
+
+        function updateRatingText() {
+            const ratings = ['', 'Poor', 'Fair', 'Good', 'Very Good', 'Excellent'];
+            ratingText.textContent = ratings[currentRating] || 'Click to rate';
+        }
+
+        // Form Submissions
+        document.getElementById('orderForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('🎉 Order placed successfully! Your drone delivery will arrive in 30 minutes. Order ID: SKD-2024-' + Math.floor(Math.random() * 1000));
+        });
+
+        document.getElementById('feedbackForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            if (currentRating === 0) {
+                alert('Please rate your experience before submitting!');
+                return;
+            }
+            alert('Thank you for your feedback! We appreciate your ' + currentRating + '-star rating.');
+        });
+
+        // Drone Activation
+        function activateDrone(droneId) {
+            alert('Drone ' + droneId + ' has been activated and is ready for delivery!');
+        }
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.style.background = 'linear-gradient(135deg, rgba(37, 99, 235, 0.95), rgba(30, 64, 175, 0.95))';
+                navbar.style.backdropFilter = 'blur(10px)';
+            } else {
+                navbar.style.background = 'linear-gradient(135deg, var(--primary-color), var(--secondary-color))';
+                navbar.style.backdropFilter = 'none';
+            }
+        });
+       </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'97c4d6b700a27eeb',t:'MTc1NzQwMTU0Mi4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
